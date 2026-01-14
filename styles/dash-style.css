@@ -1,0 +1,50 @@
+body {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  margin: 0;
+}
+.top-bar {
+  /* background-color: red; */
+  display: flex;
+  flex-direction: row;
+  height: 7vh;
+  width: 100%;
+  border-bottom: solid 1px;
+}
+
+main {
+  display: flex;
+  flex-direction: row;
+  height: 93vh;
+}
+.sidebar {
+  /* background-color: green; */
+  border-right: solid 1px;
+  width: 70px;
+}
+.content {
+  /* background-color: aqua; */
+  flex: 1;
+}
+
+
+.sidebar a {
+  text-decoration: none;
+}
+
+.sidebutton {
+  text-align: center;
+  padding: 10px 0;
+  margin: 7px;
+  border: 1px solid;
+  border-radius: 16px;
+}
+.sidebutton a {
+  font-size: 30px;
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+.sidebutton a:hover {
+  transform: scale(1.1);
+}
